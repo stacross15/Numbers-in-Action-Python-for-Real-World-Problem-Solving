@@ -1,0 +1,16 @@
+"""
+Asignment Title: Numbers in Action: Python for Real-World Problem Solving
+Stacy Ross
+09/13/2025
+"""
+
+***
+PART 1: Basic Numerical Operations
+***
+
+from decimal import Decimal, getcontext
+import math
+
+getcontext().prec = 10
+
+//Write four variable declarations; integer, float, complex number, decimal //
